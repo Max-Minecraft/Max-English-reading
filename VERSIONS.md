@@ -12,3 +12,4 @@
 | v1.5 | 2026-11-13 | 新增 Day 11：Darkness on the Sun（太阳上的“黑暗”，新分类 Mystery 未解之谜），共 11 篇 |
 | v1.6 | 2026-11-13 | 新上线精读背单词页 vocab.html（11 篇 194 词，按篇分组+下拉选篇）；精读页顶部加「🎯 背单词」入口互链 |
 | v1.7 | 2026-11-27 | 新增 Day 12：The Great Wall of the Ocean（海洋中的长城，Nature 自然），共 12 篇 / 212 词 |
+| v1.8 | 2026-11-27 | 新增 Day 13：The First Lady of Science（科学界第一夫人·居里夫人，People 人物），共 13 篇 / 230 词 |
